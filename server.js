@@ -42,6 +42,10 @@ app.get('/googlef5645ebef820ac0a.html', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'googlef5645ebef820ac0a.html'));
 });
 
+app.get('/BingSiteAuth.xml', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'BingSiteAuth.xml'));
+});
+
 // Handle React Router SPA routing fallback
 app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'dist', 'index.html'));
